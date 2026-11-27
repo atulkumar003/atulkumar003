@@ -4,7 +4,7 @@
 
 ### Backend Python Developer
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2F81F7&center=true&vCenter=true&width=520&lines=Building+web+apps+with+Flask+%26+SQL;B.Sc+Data+Science+%40+IIT+Madras;Open+to+internships)](https://portfolio-flask-9kjd.onrender.com/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2F81F7&center=true&vCenter=true&width=520&lines=Building+web+apps+with+Flask+%26+SQL;BS+Data+Science+%40+IIT+Madras;Open+to+internships)](https://portfolio-flask-9kjd.onrender.com/)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=render&logoColor=white)](https://portfolio-flask-9kjd.onrender.com/)
 [![Resume](https://img.shields.io/badge/Resume-DC2626?style=for-the-badge&logo=readme&logoColor=white)](https://drive.google.com/file/d/1kHI2qjQxjaW2-G5Di4os7_lN7G4iCRo9/view?usp=drive_link)
