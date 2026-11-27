@@ -28,6 +28,7 @@ I'm currently **looking for an internship** where I can work on backend developm
 
 ### 🎓 Examination Management Portal (EMP)
 
+[![Live](https://img.shields.io/badge/Live_Site-16A34A?style=flat-square&logo=render&logoColor=white)](https://emp-6ok4.onrender.com/)
 [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/atulkumar003/emp)
 
 A role-based web app that manages the full exam cycle, from creating exams to publishing results.
